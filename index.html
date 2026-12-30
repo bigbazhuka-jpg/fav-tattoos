@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAV TATTOOS | Ibadan</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#050505;color:#fff;line-height:1.6}
+a{color:#fff;text-decoration:none}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px 20px;background:radial-gradient(circle at center,#2a2a2a,#050505 70%)}
+.logo{font-size:64px}.hero h1{font-size:52px;letter-spacing:4px;line-height:1.1}
+.hero p{color:#ccc;margin:15px 0 25px;font-size:19px}
+.btn{background:#fff;color:#000;padding:15px 28px;border-radius:30px;font-weight:bold;display:inline-block}
+section{padding:65px 20px;max-width:1000px;margin:auto}
+h2{font-size:34px;margin-bottom:20px;text-align:center;letter-spacing:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:#151515;border:1px solid #333;border-radius:16px;padding:24px}
+.card h3{margin-bottom:8px}.card p{color:#bbb}
+.gallery div{height:230px;border-radius:16px;background:linear-gradient(145deg,#333,#0d0d0d);display:flex;align-items:center;justify-content:center;font-size:52px;border:1px solid #333}
+input,textarea,select{width:100%;padding:14px;margin:8px 0;border-radius:10px;border:1px solid #444;background:#151515;color:#fff}
+button{width:100%;padding:16px;border:0;border-radius:30px;background:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+footer{text-align:center;padding:35px 20px;color:#999;border-top:1px solid #222}
+.float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;padding:14px 20px;border-radius:30px;font-weight:bold}
+</style></head><body>
+
+<div class="hero">
+<div class="logo">🖤</div>
+<h1>FAV<br>TATTOOS</h1>
+<p>You think it, I ink it.<br>Ibadan, Nigeria</p>
+<a class="btn" href="https://wa.me/2348105424361">Book on WhatsApp</a>
+</div>
+
+<section><h2>ABOUT</h2>
+<p style="text-align:center;color:#ccc">Clean, bold and custom tattoos made with care. Send your idea, size and placement, and let's turn it into art you will love forever.</p></section>
+
+<section><h2>STYLES</h2><div class="grid">
+<div class="card"><h3>🖤 Blackwork</h3><p>Bold black designs with strong contrast.</p></div>
+<div class="card"><h3>✒️ Fine Line</h3><p>Delicate, clean and detailed work.</p></div>
+<div class="card"><h3>✨ Small Tattoos</h3><p>Minimal pieces, names, symbols and dates.</p></div>
+<div class="card"><h3>🎨 Custom Designs</h3><p>Your idea, designed specially for you.</p></div>
+<div class="card"><h3>🔥 Cover-Ups</h3><p>Transform an old tattoo into something new.</p></div>
+<div class="card"><h3>💬 Consultation</h3><p>Not sure yet? Chat first, no pressure.</p></div>
+</div></section>
+
+<section><h2>GALLERY</h2><div class="grid gallery">
+<div>🖤</div><div>🦋</div><div>🌹</div><div>🐍</div><div>✨</div><div>🕷️</div>
+</div><p style="text-align:center;color:#999;margin-top:15px">More work available on WhatsApp</p></section>
+
+<section><h2>PRICE</h2>
+<p style="text-align:center;color:#ccc">Price depends on size, placement and design. Send your idea on WhatsApp for a quote.</p></section>
+
+<section><h2>BOOK NOW</h2>
+<input id="name" placeholder="Your name">
+<textarea id="idea" placeholder="Describe your tattoo idea"></textarea>
+<input id="size" placeholder="Size e.g. small, 5 inches">
+<input id="place" placeholder="Body placement e.g. forearm">
+<input id="date" type="date">
+<button onclick="book()">Send Booking to WhatsApp</button></section>
+
+<section><h2>AFTERCARE</h2><div class="grid">
+<div class="card"><h3>Keep it clean</h3><p>Wash gently with clean hands.</p></div>
+<div class="card"><h3>Moisturise</h3><p>Use a thin layer as advised.</p></div>
+<div class="card"><h3>No scratching</h3><p>Let it heal naturally.</p></div>
+<div class="card"><h3>Avoid swimming</h3><p>Until fully healed.</p></div>
+</div></section>
+
+<footer>FAV TATTOOS, Ibadan<br>WhatsApp: 08105424361<br><br>Website designed by Bazhuka</footer>
+<a class="float" href="https://wa.me/2348105424361">WhatsApp</a>
+
+<script>
+function book(){
+let msg=`Hello FAV TATTOOS, I want to book.%0AName: ${name.value}%0AIdea: ${idea.value}%0ASize: ${size.value}%0APlacement: ${place.value}%0ADate: ${date.value}`;
+window.open('https://wa.me/2348105424361?text='+msg);
+}
+</script></body></html>
